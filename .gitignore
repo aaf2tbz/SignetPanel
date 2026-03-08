@@ -1,0 +1,16 @@
+# User config (contains GitHub username, local paths)
+config.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# BLE cache (device-specific)
+.panel_address
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
